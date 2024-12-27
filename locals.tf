@@ -2,7 +2,7 @@ locals {
   acr_uri               = local.private_acr ? local.private_acr_uri : "azureipam.azurecr.io"
   deploy_as_container   = true
   deploy_as_func        = false
-  existing_la_workspace = "[EXISTING_LA_WORKSPACE]" # Set as null to provision a new workspace
+  existing_la_workspace = "[null]" # Set as null to provision a new workspace
   health_check_path     = "/api/status"
   location              = "uksouth"
   private_acr           = false
@@ -29,32 +29,32 @@ locals {
     IDENTITY-ID = {
       value           = module.managed_identity.client_id
       content_type    = "text/plain"
-      expiration_date = "2024-12-31T00:00:00Z"
+      expiration_date = "2025-01-31T00:00:00Z"
     }
     UI-ID = {
       value           = var.uiappid
       content_type    = "text/plain"
-      expiration_date = "2024-12-31T00:00:00Z"
+      expiration_date = "2025-01-31T00:00:00Z"
     }
     ENGINE-ID = {
       value           = var.engineappid
       content_type    = "text/plain"
-      expiration_date = "2024-12-31T00:00:00Z"
+      expiration_date = "2025-01-31T00:00:00Z"
     }
     ENGINE-SECRET = {
       value           = var.engineappsecret
       content_type    = "text/plain"
-      expiration_date = "2024-12-31T00:00:00Z"
+      expiration_date = "2025-01-31T00:00:00Z"
     }
     TENANT-ID = {
       value           = data.azurerm_client_config.current.tenant_id
       content_type    = "text/plain"
-      expiration_date = "2024-12-31T00:00:00Z"
+      expiration_date = "2025-01-31T00:00:00Z"
     }
     COSMOS-KEY = {
       value           = module.cosmos_db.cosmos_primary_key
       content_type    = "password"
-      expiration_date = "2025-12-31T12:00:00Z"
+      expiration_date = "2025-01-31T12:00:00Z"
     }
   }
 
@@ -75,8 +75,8 @@ locals {
   }
 
   tags = {
-    "[TAG 1]" = "[TAG1]"
-    "[TAG 2]" = "[TAG2]"
-    "[TAG 3]" = "[TAG3]"
+    "[TAG 1]" = "[Adam Pratt]"
+    "[TAG 2]" = "[3Cloud Solutions, LLC.]"
+    "[TAG 3]" = "[Cloud Platform]"
   }
 }
