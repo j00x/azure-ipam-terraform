@@ -1,5 +1,5 @@
 locals {
-  acr_uri               = local.private_acr ? local.private_acr_uri : "csazureipam.azurecr.io"
+  acr_uri               = local.private_acr ? local.private_acr_uri : "azureipam.azurecr.io"
   deploy_as_container   = true
   deploy_as_func        = false
   existing_la_workspace = "[null]" # Set as null to provision a new workspace
