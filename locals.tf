@@ -72,7 +72,7 @@ resource_names = {
       function_plan      = "[INFRA-USEAST-CS-FPLAN]"
       key_vault          = "[INFRA-USEAST-CS-KV]"
       managed_identity   = "[INFRA-USEAST-CS-MI]"
-      storage_account    = "[infrauseastcssa]"
+      storage_account    = "[INFRA-USEAST-CS-SA]"
       workspace          = "[INFRA-USEAST-CS-LA]"
     }
   }
