@@ -1,3 +1,4 @@
+[![Board Status](https://dev.azure.com/ap-remote/55ae92bb-f5d5-4d63-b77b-70e730b37355/e21861c3-7eba-4594-893f-d3f4e0f7d454/_apis/work/boardbadge/3295723f-8448-4a4a-a2cb-82750f76241d)](https://dev.azure.com/ap-remote/55ae92bb-f5d5-4d63-b77b-70e730b37355/_boards/board/t/e21861c3-7eba-4594-893f-d3f4e0f7d454/Microsoft.RequirementCategory)
 # Introduction 
 This is the subscription deployment for the Azure IPAM solution in Terraform.
 This is translated copy for the Bicep code provided with the solution.
